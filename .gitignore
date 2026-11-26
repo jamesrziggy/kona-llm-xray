@@ -1,0 +1,29 @@
+# Never commit compiled C Kona binaries or upstream Kona source into this repo
+k
+k.exe
+kona/
+kona_src/
+*.o
+*.so
+*.dll
+*.dylib
+
+# Python / caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Model weights, traces, logs, secrets
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.gguf
+*.npy
+*.npz
+*.f64
+*.log
+.env
+outputs/
+results/
